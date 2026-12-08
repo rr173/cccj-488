@@ -138,6 +138,7 @@ MIDDLEWARE = (
     "django.middleware.clickjacking.XFrameOptionsMiddleware",
     "wagtail.test.middleware.BlockDodgyUserAgentMiddleware",
     "wagtail.contrib.redirects.middleware.RedirectMiddleware",
+    "wagtail.contrib.page_relocation.middleware.LegacyAddressMiddleware",
 )
 
 INSTALLED_APPS = [
@@ -148,6 +149,7 @@ INSTALLED_APPS = [
     # There's nothing special about wagtailredirects, we just need to have one
     # app which uses AppConfigs to test that hooks load properly
     "wagtail.contrib.redirects.apps.WagtailRedirectsAppConfig",
+    "wagtail.contrib.page_relocation.apps.PageRelocationAppConfig",
     "wagtail.test.testapp",
     "wagtail.test.demosite",
     "wagtail.test.snippets",
